@@ -387,19 +387,18 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/gamee5miles.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            "Images/Masks/Mask-pictures/game5miles.jpeg,
+            "Images/Masks/Mask-pictures/game4side.jpeg",
+            "Images/Masks/Mask-pictures/game4eye.jpeg",
+            "Images/Masks/Mask-pictures/game4singleeye.jpeg,
+            "Images/Masks/Mask-pictures/game4inside.jpeg",
+            
         ],
 
-         video: "Videos/tobeyvideo.mp4",
+         video: "Videos",
 
         description: "Premium Raimi-inspired full-head mask.",
 
@@ -483,7 +482,7 @@ const products = [
         image: "Images/Masks/Mask-pictures/antivenom1.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/antivenom1.jpeg",
+            "Images/Masks/Mask-pictures/anitvenom1.jpeg",
             "Images/Masks/Mask-pictures/antivenom2.jpeg",
             "Images/Masks/Mask-pictures/antivenom3.jpeg",
             "Images/Masks/Mask-pictures/antivenom4.jpeg",
