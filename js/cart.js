@@ -11,8 +11,8 @@
 ========================================================== */
 
 const ECWID_PRODUCT_IDS = {
-    "Amazing Spider V1": 846610119, 
-    "Amazing Spider V2": 846610118, 
+    "Amazing Spider 1": 846610119, 
+    "Amazing Spider 2": 846610118, 
     "Black Symbiote Mask": 846610124, 
     "Brand New Day Mask": 846610122, 
     "Spider-Verse Mask": 846610125, 
@@ -49,6 +49,12 @@ const ECWID_PRODUCT_IDS = {
     "Tom Stark Suit Mask - Black": 856800416,
 
     "Head Stand": 866106060
+    "Game5 Miles": 880662126,
+    "Gamee 4 Peter": 880662129,
+    "Anti-Venom Mask": 880662599,
+    "Game5 Symbiote": 880661102,
+    "Game5 Venom mask": 880661104,
+    "Amazing 1 Webshooters": 880661105
 
 };
 
