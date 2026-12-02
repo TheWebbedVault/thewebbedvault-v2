@@ -434,21 +434,20 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/game4front.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            "Images/Masks/Mask-pictures/game4front.jpeg",
+            "Images/Masks/Mask-pictures/game4side.jpeg",
+            "Images/Masks/Mask-pictures/game4eye.jpeg",
+            "Images/Masks/Mask-pictures/game4singleeye.jpeg",
+            "Images/Masks/Mask-pictures/game4inside.jpeg",
+           
         ],
 
-         video: "Videos/tobeyvideo.mp4",
+         video: "Videos",
 
-        description: "Premium Raimi-inspired full-head mask.",
+        description: "Premium Game4-inspired full-head mask.",
 
         features: [
             "Raised 3D webbing",
@@ -481,21 +480,19 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/antivenom1.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            "Images/Masks/Mask-pictures/antivenom1.jpeg",
+            "Images/Masks/Mask-pictures/antivenom2.jpeg",
+            "Images/Masks/Mask-pictures/antivenom3.jpeg",
+            "Images/Masks/Mask-pictures/antivenom4.jpeg",
+            
         ],
 
-         video: "Videos/tobeyvideo.mp4",
+         video:  "Videos",
 
-        description: "Premium Raimi-inspired full-head mask.",
+        description: "Premium Game5-inspired full-head mask.",
 
         features: [
             "Raised 3D webbing",
@@ -528,19 +525,18 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/gm51.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
+            "Images/Masks/Mask-pictures/gm51.jpeg",
+            "Images/Masks/Mask-pictures/gm52.jpeg",
+            "Images/Masks/Mask-pictures/gm53.jpeg",
+            "Images/Masks/Mask-pictures/gm54.jpeg",
             "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            
         ],
 
-         video: "Videos/tobeyvideo.mp4",
+         video: "Videos",
 
         description: "Premium Raimi-inspired full-head mask.",
 
@@ -604,12 +600,56 @@ const products = [
         returns: "30-day returns accepted."
 
     },
+
+    {
+        id: 14,
+
+        ecwidId: 880685342,
+
+        name: "Gwen mask",
+
+        category: "Masks",
+
+        price: 75,
+
+        badge: "Collectible!",
+
+        featured: false,
+
+        stock: 3,
+
+        image: "Images/Masks/Mask-pictures/gwen1.jpeg",
+
+        images: [
+            "Images/Masks/Mask-pictures/gwen1.jpeg",
+            "Images/Masks/Mask-pictures/gwen2.jpeg",
+            "Images/Masks/Mask-pictures/gwen3.jpeg",
+            
+        ],
+
+         video: "Videos",
+
+        description: "Premium Raimi-inspired full-head mask.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "No back shell",
+            "Comfortable fit"
+        ],
+
+        shipping: "Ships withib 2-3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
     /* ==========================================================
        GLOVES
     ========================================================== */
 
     {
-        id: 14,
+        id: 15,
 
         ecwidId: 846610121,
 
@@ -652,7 +692,7 @@ const products = [
     },
 
     {
-        id: 15,
+        id: 16,
 
         ecwidId: 849846652,
         
@@ -694,7 +734,7 @@ const products = [
     },
 
     {
-        id: 16,
+        id: 17,
 
         ecwidId: 849849183,
 
@@ -736,7 +776,7 @@ const products = [
     },
 
     {
-        id: 17,
+        id: 18,
 
         ecwidId: 849846654,
 
@@ -781,7 +821,7 @@ const products = [
 
     {
    
-    id: 18,
+    id: 19,
 
     ecwidId: 853014986,
 
@@ -820,7 +860,7 @@ const products = [
 },
 
 {
-    id: 19,
+    id: 20,
     
     ecwidId:849849194,
     
@@ -868,7 +908,7 @@ const products = [
     ========================================================== */
 
     {
-        id: 20,
+        id: 21,
        
         ecwidId: 849846650,
        
@@ -907,7 +947,7 @@ const products = [
     },
 
     {
-        id: 21,
+        id: 22,
 
         ecwidId: 846610120,
 
@@ -954,7 +994,7 @@ const products = [
     },
 
     {
-        id: 22,
+        id: 23,
 
         ecwidId: 846610123,
         
@@ -997,7 +1037,7 @@ const products = [
     },
 
        {
-        id: 23,
+        id: 24,
 
         ecwidId: 880661105,
 
@@ -1046,7 +1086,7 @@ const products = [
        ACCESSORIES
     ========================================================== */ 
       {
-        id: 24,
+        id: 25,
          
         ecwidId: 853021447, 
         
@@ -1094,7 +1134,7 @@ const products = [
 
     {
         
-    id: 25,
+    id: 26,
 
     name: "Washed Denim Bag",
 
@@ -1134,7 +1174,7 @@ const products = [
 
 {
         
-    id: 26,
+    id: 27,
 
     name: "V2 Denim Bag",
      
@@ -1175,7 +1215,7 @@ const products = [
 
 {
         
-    id: 27,
+    id: 28,
 
     ecwidId: 867390302,
 
@@ -1217,7 +1257,7 @@ const products = [
 
 {
         
-    id: 28,
+    id: 29,
 
     name: "Pin",
 
@@ -1262,7 +1302,7 @@ const products = [
 ========================================================== */
 
 {
-    id: 29,
+    id: 30,
     ecwidId: 856805079,
     name: "Amazing Spider 1 Mask V2",
     category: "Masks",
@@ -1295,7 +1335,7 @@ const products = [
 },
 
 {
-    id: 30,
+    id: 31,
     ecwidId: 856800422,
     name: "Amazing Spider 2 Mask V2",
     category: "Masks",

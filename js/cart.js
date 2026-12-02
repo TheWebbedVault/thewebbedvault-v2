@@ -48,12 +48,13 @@ const ECWID_PRODUCT_IDS = {
     "Tom Stark Suit Mask - Red": 856800413,
     "Tom Stark Suit Mask - Black": 856800416,
 
-    "Head Stand": 866106060
+    "Head Stand": 866106060,
     "Game5 Miles": 880662126,
     "Gamee 4 Peter": 880662129,
     "Anti-Venom Mask": 880662599,
     "Game5 Symbiote": 880661102,
     "Game5 Venom mask": 880661104,
+    "Gwen mask": 880685342,
     "Amazing 1 Webshooters": 880661105
 
 };
