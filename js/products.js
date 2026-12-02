@@ -22,7 +22,7 @@ const products = [
 
         badge: "Collectible!",
 
-        featured: false,
+        featured: true,
 
         stock: 3,
 
@@ -205,9 +205,9 @@ const products = [
 
         price: 75,
 
-        badge: "Popular!",
+        badge: "New release!",
 
-        featured: false,
+        featured: true,
 
         stock: 0,
 
@@ -247,7 +247,7 @@ const products = [
 
         price: 75,
 
-        badge: "Trending!",
+        badge: "Trendy!",
 
         featured: true,
 
@@ -339,7 +339,7 @@ const products = [
 
         price: 75,
 
-        badge: "New!",
+        badge: "New release!",
 
         featured: false,
 
@@ -370,246 +370,13 @@ const products = [
 
     },
 
-      {
-        id: 9,
-
-        ecwidId: 880662126,
-
-        name: "Game5 Miles",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "Collectible!",
-
-        featured: true,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Raised 3D webbing",
-            "Magnetic lenses",
-            "Premium lycra fabric",
-            "No back shell",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
-
-      {
-        id: 10,
-
-        ecwidId: 880662129,
-
-        name: "Gamee 4 Peter",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "New!",
-
-        featured: true,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Raised 3D webbing",
-            "Magnetic lenses",
-            "Premium lycra fabric",
-            "No back shell",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
-
-      {
-        id: 11,
-
-        ecwidId: 880662599,
-
-        name: "Anti-Venom Mask",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "New!",
-
-        featured: true,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Raised 3D webbing",
-            "Magnetic lenses",
-            "Premium lycra fabric",
-            "Magnetic front and back shell",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
-
-      {
-        id: 12,
-
-        ecwidId: 880661102,
-
-        name: "Game5 Symbiote",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "Collectible!",
-
-        featured: true,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Raised 3D webbing",
-            "Magnetic lenses",
-            "Premium lycra fabric",
-            "No back shell",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
-
-      {
-        id: 13,
-
-        ecwidId: 880661104,
-
-        name: "Game5 Venom mask",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "Collectible!",
-
-        featured: false,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Raised 3D webbing",
-            "Magnetic lenses",
-            "Premium lycra fabric",
-            "No back shell",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
+    
     /* ==========================================================
        GLOVES
     ========================================================== */
 
     {
-        id: 14,
+        id: 9,
 
         ecwidId: 846610121,
 
@@ -652,7 +419,7 @@ const products = [
     },
 
     {
-        id: 15,
+        id: 10,
 
         ecwidId: 849846652,
         
@@ -694,7 +461,7 @@ const products = [
     },
 
     {
-        id: 16,
+        id: 11,
 
         ecwidId: 849849183,
 
@@ -736,7 +503,7 @@ const products = [
     },
 
     {
-        id: 17,
+        id: 12,
 
         ecwidId: 849846654,
 
@@ -781,7 +548,7 @@ const products = [
 
     {
    
-    id: 18,
+    id: 13,
 
     ecwidId: 853014986,
 
@@ -820,7 +587,7 @@ const products = [
 },
 
 {
-    id: 19,
+    id: 14,
     
     ecwidId:849849194,
     
@@ -830,9 +597,9 @@ const products = [
 
     price: 52,
 
-    badge: "popular",
+    badge: "New Drop",
 
-    featured: false,
+    featured: true,
 
     stock: 10,
 
@@ -868,7 +635,7 @@ const products = [
     ========================================================== */
 
     {
-        id: 20,
+        id: 15,
        
         ecwidId: 849846650,
        
@@ -907,7 +674,7 @@ const products = [
     },
 
     {
-        id: 21,
+        id: 16,
 
         ecwidId: 846610120,
 
@@ -954,7 +721,7 @@ const products = [
     },
 
     {
-        id: 22,
+        id: 17,
 
         ecwidId: 846610123,
         
@@ -996,57 +763,12 @@ const products = [
 
     },
 
-       {
-        id: 23,
-
-        ecwidId: 880661105,
-
-        name: "Amazing 1 Webshooters",
-
-        category: "Masks",
-
-        price: 75,
-
-        badge: "Neew!",
-
-        featured: true,
-
-        stock: 3,
-
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
-
-        images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
-        ],
-
-         video: "Videos/tobeyvideo.mp4",
-
-        description: "Premium Raimi-inspired full-head mask.",
-
-        features: [
-            "Magnetic",
-            "4 Straps included",
-            "Movie Accurate",
-            "Lights up",
-            "Comfortable fit"
-        ],
-
-        shipping: "Ships withib 2-3 business days.",
-
-        returns: "30-day returns accepted."
-
-    },
+    
     /* ==========================================================
        ACCESSORIES
     ========================================================== */ 
       {
-        id: 24,
+        id: 18,
          
         ecwidId: 853021447, 
         
@@ -1094,7 +816,7 @@ const products = [
 
     {
         
-    id: 25,
+    id: 19,
 
     name: "Washed Denim Bag",
 
@@ -1104,7 +826,7 @@ const products = [
 
     price: 65,
 
-    badge: "Coming Soon!",
+    badge: "Popular",
 
     featured: false,
 
@@ -1134,7 +856,7 @@ const products = [
 
 {
         
-    id: 26,
+    id: 20,
 
     name: "V2 Denim Bag",
      
@@ -1175,7 +897,7 @@ const products = [
 
 {
         
-    id: 27,
+    id: 21,
 
     ecwidId: 867390302,
 
@@ -1217,7 +939,7 @@ const products = [
 
 {
         
-    id: 28,
+    id: 22,
 
     name: "Pin",
 
@@ -1229,7 +951,7 @@ const products = [
 
     badge: "Cosplay",
 
-    featured: false,
+    featured: true,
 
     stock: 10,
 
@@ -1262,7 +984,7 @@ const products = [
 ========================================================== */
 
 {
-    id: 29,
+    id: 23,
     ecwidId: 856805079,
     name: "Amazing Spider 1 Mask V2",
     category: "Masks",
@@ -1290,12 +1012,12 @@ const products = [
         "Magnetic lenses",
         "Comfortable fit",
         "Breathable fabric",
-        "No Back Shell",
+        "Non magnetic back shell",
     ]
 },
 
 {
-    id: 30,
+    id: 24,
     ecwidId: 856800422,
     name: "Amazing Spider 2 Mask V2",
     category: "Masks",
@@ -1331,7 +1053,7 @@ const products = [
 },
 
 {
-    id: 31,
+    id: 25,
     ecwidId:856805082,
     name: "Spider-Verse Mask V2",
     category: "Masks",
@@ -1360,7 +1082,7 @@ const products = [
 },
 
 {
-    id: 32,
+    id: 26,
     ecwidId: 856805080,
     name: "BND Mask V2",
     category: "Masks",
@@ -1388,7 +1110,7 @@ const products = [
     ]
 },
 {
-    id: 33,
+    id: 27,
     ecwidId: 856800423,
 
     name: "Basic Web Shooter",
@@ -1431,7 +1153,7 @@ const products = [
 },
 
 {
-    id: 34,
+    id: 28,
     ecwidId: 856800413,
 
     name: "Tom Stark Suit Mask - Red",
@@ -1473,7 +1195,7 @@ const products = [
 },
 
 {
-    id: 35,
+    id: 29,
     ecwidId: 856800416,
 
     name: "Tom Stark Suit Mask - Black",
@@ -1516,7 +1238,7 @@ const products = [
 },
 
 {
-    id: 36,
+    id: 30,
     ecwidId: 866106060,
 
     name: "Head Stand",
