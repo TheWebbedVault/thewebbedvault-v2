@@ -1370,7 +1370,7 @@ const products = [
 },
 
 {
-    id: 31,
+    id: 32,
     ecwidId:856805082,
     name: "Spider-Verse Mask V2",
     category: "Masks",
@@ -1399,7 +1399,7 @@ const products = [
 },
 
 {
-    id: 32,
+    id: 33,
     ecwidId: 856805080,
     name: "BND Mask V2",
     category: "Masks",
@@ -1427,7 +1427,7 @@ const products = [
     ]
 },
 {
-    id: 33,
+    id: 34,
     ecwidId: 856800423,
 
     name: "Basic Web Shooter",
@@ -1470,7 +1470,7 @@ const products = [
 },
 
 {
-    id: 34,
+    id: 35,
     ecwidId: 856800413,
 
     name: "Tom Stark Suit Mask - Red",
@@ -1512,7 +1512,7 @@ const products = [
 },
 
 {
-    id: 35,
+    id: 36,
     ecwidId: 856800416,
 
     name: "Tom Stark Suit Mask - Black",
@@ -1555,7 +1555,7 @@ const products = [
 },
 
 {
-    id: 36,
+    id: 37,
     ecwidId: 866106060,
 
     name: "Head Stand",
