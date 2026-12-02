@@ -422,7 +422,7 @@ const products = [
 
         ecwidId: 880662129,
 
-        name: "Gamee 4 Peter",
+        name: "Game 4 Peter",
 
         category: "Masks",
 
