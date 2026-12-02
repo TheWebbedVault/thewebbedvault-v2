@@ -1229,7 +1229,7 @@ const products = [
 
     badge: "Cosplay",
 
-    featured: true,
+    featured: false,
 
     stock: 10,
 
