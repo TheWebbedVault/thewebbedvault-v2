@@ -391,10 +391,10 @@ const products = [
 
         images: [
             "Images/Masks/Mask-pictures/game5miles.jpeg,
-            "Images/Masks/Mask-pictures/game4side.jpeg",
-            "Images/Masks/Mask-pictures/game4eye.jpeg",
-            "Images/Masks/Mask-pictures/game4singleeye.jpeg,
-            "Images/Masks/Mask-pictures/game4inside.jpeg",
+            "Images/Masks/Mask-pictures/game5miles2.jpeg",
+            "Images/Masks/Mask-pictures/game5miles3.jpeg",
+            "Images/Masks/Mask-pictures/game5mileseeye.jpeg,
+            "Images/Masks/Mask-pictures/gm4.jpeg",
             
         ],
 
