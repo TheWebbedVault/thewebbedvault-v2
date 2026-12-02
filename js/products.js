@@ -1295,7 +1295,7 @@ const products = [
 },
 
 {
-    id 30,
+    id: 30,
     ecwidId: 856800422,
     name: "Amazing Spider 2 Mask V2",
     category: "Masks",
