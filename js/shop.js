@@ -11,6 +11,8 @@ ELEMENTS
 
 const productsContainer = document.getElementById("productsContainer");
 
+const clearanceContainer = document.getElementById("clearanceProducts");
+
 const filterButtons = document.querySelectorAll(".filter-btn");
 
 const searchInput =
@@ -192,7 +194,38 @@ function renderProducts(productList) {
 
         .join("");
 
-    initialiseButtons();
+    initialiseButtons(productsContainer);
+
+}
+
+/* ==========================================================
+   CLEARANCE SECTION
+========================================================== */
+
+function renderClearanceProducts() {
+
+    if (!clearanceContainer) return;
+
+    const clearanceProducts = Store.getProducts().filter(product =>
+        product.clearance === true
+    );
+
+    const clearanceSection = document.getElementById("clearanceSection");
+
+    if (clearanceSection) {
+        clearanceSection.hidden = clearanceProducts.length === 0;
+    }
+
+    if (clearanceProducts.length === 0) {
+        clearanceContainer.innerHTML = "";
+        return;
+    }
+
+    clearanceContainer.innerHTML = clearanceProducts
+        .map(createProductCard)
+        .join("");
+
+    initialiseButtons(clearanceContainer);
 
 }
 
@@ -200,9 +233,9 @@ function renderProducts(productList) {
 BUTTON EVENTS
 ========================================================== */
 
-function initialiseButtons() {
+function initialiseButtons(container = document) {
 
-    document.querySelectorAll(".wishlist-btn").forEach(button => {
+    container.querySelectorAll(".wishlist-btn").forEach(button => {
 
         button.addEventListener("click", () => {
 
@@ -228,7 +261,7 @@ function initialiseButtons() {
 
     });
 
-    document.querySelectorAll(".cart-btn").forEach(button => {
+    container.querySelectorAll(".cart-btn").forEach(button => {
 
         button.addEventListener("click", () => {
 
@@ -376,6 +409,7 @@ filterButtons.forEach(button=>{
         selectedCategory = button.dataset.filter;
 
         updateShop();
+        renderClearanceProducts();
 
     });
 
@@ -392,6 +426,8 @@ if(searchInput){
         searchQuery = e.target.value.trim();
 
         updateShop();
+        renderClearanceProducts();
+
 
     });
 
@@ -407,8 +443,9 @@ if(sortSelect){
 
         sortOption = e.target.value;
 
+    
         updateShop();
-
+       renderClearanceProducts();
     });
 
 }
@@ -483,8 +520,8 @@ if (search) {
     /* ======================================================
        RENDER PRODUCTS
     ====================================================== */
-
-    updateShop();
+     updateShop();
+     renderClearanceProducts();
 
     /* ======================================================
        UPDATE COUNTS

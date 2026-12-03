@@ -118,15 +118,21 @@ function createProductCard(product) {
                 </h3>
 
 
-                <p
-                    class="price"
-                    data-gbp-price="${product.price}">
+                <p class="price" data-gbp-price="${product.price}">
 
-                    ${Store.formatCurrency(
-                        product.price
-                    )}
+    <span style="text-decoration:line-through;color:#999;font-size:14px;">
+        ${Store.formatCurrency(product.price)}
+    </span>
 
-                </p>
+    <strong style="color:#e32636;font-size:20px;margin-left:8px;">
+        ${Store.formatCurrency(product.price * 0.90)}
+    </strong>
+
+    <span style="background:#e32636;color:white;padding:4px 7px;border-radius:4px;font-size:10px;margin-left:6px;font-weight:bold;">
+        10% OFF
+    </span>
+
+</p>
 
 
                 <button

@@ -11,6 +11,7 @@ const products = [
 
     {
         id: 1,
+        clearance: false,
 
         ecwidId: 846610126,
 
@@ -58,6 +59,7 @@ const products = [
 
     {
         id: 2,
+        clearance: false,
 
         ecwidId: 846610124,
        
@@ -107,7 +109,7 @@ const products = [
 
     {
         id: 3,
-
+        clearance: false,
         ecwidId: 846610119,
        
         name: "Amazing Spider 1",
@@ -154,6 +156,7 @@ const products = [
 
     {
         id: 4,
+        clearance: false,
 
         ecwidId: 846610118,
         
@@ -196,7 +199,7 @@ const products = [
 
     {
         id: 5,
-
+        clearance: false,
         ecwidId: 846610125,
         
         name: "Spider-Verse Mask",
@@ -238,6 +241,7 @@ const products = [
 
     {
         id: 6,
+        clearance: false,
 
         ecwidId: 846610122,
 
@@ -286,6 +290,8 @@ const products = [
     {
    
         id: 7,
+        clearance: false,
+
 
     name: "Iron Man Helmet",
    
@@ -372,6 +378,7 @@ const products = [
 
       {
         id: 9,
+        clearance: false,
 
         ecwidId: 880662126,
 
@@ -387,7 +394,7 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/gamee5miles.jpeg",
+        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
 
         images: [
             "Images/Masks/Mask-pictures/game5miles.jpeg",
@@ -418,6 +425,7 @@ const products = [
 
       {
         id: 10,
+        clearance: false,
 
         ecwidId: 880662129,
 
@@ -465,6 +473,8 @@ const products = [
       {
         id: 11,
 
+        clearance: false,
+
         ecwidId: 880662599,
 
         name: "Anti-Venom Mask",
@@ -479,7 +489,7 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/antivenom1.jpeg",
+        image: "Images/Masks/Mask-pictures/anitvenom1.jpeg",
 
         images: [
             "Images/Masks/Mask-pictures/anitvenom1.jpeg",
@@ -1335,10 +1345,12 @@ const products = [
 
 {
     id: 31,
+    clearance: true,
+
     ecwidId: 856800422,
     name: "Amazing Spider 2 Mask V2",
     category: "Masks",
-    price: 55,
+    price: 50,
     image: "Images/Budget/Budget-tasm2-front.jpeg",
 
     
@@ -1470,14 +1482,15 @@ const products = [
 },
 
 {
-    id: 35,
+    id: 34,
     ecwidId: 856800413,
+    Clearance: true,
 
     name: "Tom Stark Suit Mask - Red",
 
     category: "Masks",
 
-    price: 20,
+    price: 12,
 
     badge: "Perfect",
 
@@ -1512,14 +1525,15 @@ const products = [
 },
 
 {
-    id: 36,
+    id: 35,
     ecwidId: 856800416,
+    clearance: true,
 
     name: "Tom Stark Suit Mask - Black",
 
     category: "Masks",
 
-    price: 20,
+    price: 12,
 
     badge: "Perfect",
 

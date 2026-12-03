@@ -5985,3 +5985,72 @@ p{
     outline: none;
     border-color: #e50914;
 }
+
+/* ==========================================================
+   CLEARANCE SECTION
+========================================================== */
+
+.clearance-section[hidden] {
+    display: none !important;
+}
+
+.clearance-section {
+    padding: 70px 8% 55px;
+    background:
+        linear-gradient(180deg, rgba(209,31,57,.10), transparent 75%),
+        var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.clearance-heading {
+    max-width: 850px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.clearance-kicker {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #ff5368;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.clearance-heading h1 {
+    margin-bottom: 12px;
+    color: var(--white);
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    letter-spacing: -1px;
+}
+
+.clearance-heading p {
+    color: var(--light-grey);
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    .clearance-section {
+        padding: 48px 6% 38px;
+    }
+
+    .clearance-heading {
+        margin-bottom: 28px;
+    }
+
+}
+
+
+/* CLEARANCE NAVIGATION LINK */
+.nav-links a.clearance-nav,
+.mobile-nav-links a.clearance-nav {
+    color: #e32636 !important;
+    font-weight: 800;
+}
+
+.nav-links a.clearance-nav:hover,
+.mobile-nav-links a.clearance-nav:hover {
+    color: #ff5968 !important;
+    text-shadow: 0 0 12px rgba(227, 38, 54, 0.5);
+}
