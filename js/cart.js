@@ -973,22 +973,17 @@ document.addEventListener(
            restoration behaviour.
         */
 
-        const page =
-            sessionStorage.getItem(
-                "ecwidPage"
-            );
+       const urlParams = new URLSearchParams(window.location.search);
 
+const page =
+    urlParams.get("ecwidPage") ||
+    sessionStorage.getItem("ecwidPage");
 
-        if (!page) {
+if (!page) {
+    return;
+}
 
-            return;
-
-        }
-
-
-        sessionStorage.removeItem(
-            "ecwidPage"
-        );
+sessionStorage.removeItem("ecwidPage"); 
 
 
         const cartLayout =
