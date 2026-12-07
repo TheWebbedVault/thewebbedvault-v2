@@ -194,7 +194,7 @@ renderProducts(
 renderProducts(
     newDropsContainer,
     product =>
-        product.badge === "New Drop"
+        [9, 10, 11, 12, 13, 14, 24].includes(product.id)
 );
 
 

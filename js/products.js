@@ -338,12 +338,13 @@ const products = [
         id: 8,
 
         ecwidId: 853014984,
+        clearance: true,
        
         name: "Stark Suit Mask",
 
         category: "Masks",
 
-        price: 75,
+        price: 64,
 
         badge: "New!",
 
@@ -1484,7 +1485,7 @@ const products = [
 {
     id: 34,
     ecwidId: 856800413,
-    Clearance: true,
+    clearance: true,
 
     name: "Tom Stark Suit Mask - Red",
 
