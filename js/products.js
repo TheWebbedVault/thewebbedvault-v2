@@ -23,7 +23,7 @@ const products = [
 
         badge: "Collectible!",
 
-        featured: false,
+        featured: true,
 
         stock: 3,
 
@@ -72,7 +72,7 @@ const products = [
         badge: "Collectible!",
 
 
-        featured: false,
+        featured: true,
 
         stock: 5,
 
@@ -120,7 +120,7 @@ const products = [
 
         badge: "Desirable!",
 
-        featured: false,
+        featured: true,
 
         stock: 5,
 
@@ -210,7 +210,7 @@ const products = [
 
         badge: "Popular!",
 
-        featured: false,
+        featured: true,
 
         stock: 0,
 
@@ -391,11 +391,11 @@ const products = [
 
         badge: "Collectible!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/game5miles.jpeg",
 
         images: [
             "Images/Masks/Mask-pictures/game5miles.jpeg",
@@ -438,7 +438,7 @@ const products = [
 
         badge: "New!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
@@ -486,13 +486,14 @@ const products = [
 
         badge: "New!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/anitvenom1.jpeg",
+        image: "Images/Masks/Mask-pictures/antivenom.jpeg",
 
         images: [
+            "Images/Masks/Mask-pictures/antivenom.jpeg",
             "Images/Masks/Mask-pictures/anitvenom1.jpeg",
             "Images/Masks/Mask-pictures/antivenom2.jpeg",
             "Images/Masks/Mask-pictures/antivenom3.jpeg",
@@ -531,7 +532,7 @@ const products = [
 
         badge: "Collectible!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
@@ -714,7 +715,7 @@ const products = [
 
         badge: "Popular",
 
-        featured: false,
+        featured: true,
 
         stock: 5,
 
@@ -1016,7 +1017,7 @@ const products = [
 
         badge: "New Drop",
 
-        featured: false,
+        featured: true,
 
         stock: 10,
 
@@ -1059,7 +1060,7 @@ const products = [
 
         badge: "Neew!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
@@ -1156,7 +1157,7 @@ const products = [
 
     badge: "Coming Soon!",
 
-    featured: false,
+    featured: true,
 
     stock: 10,
 
@@ -1313,10 +1314,11 @@ const products = [
 
 {
     id: 30,
+    clearance: true,
     ecwidId: 856805079,
     name: "Amazing Spider 1 Mask V2",
     category: "Masks",
-    price: 55,
+    price: 50,
     
     image: "Images/Budget/Budget-tasm1-front.jpeg",
            
@@ -1413,10 +1415,11 @@ const products = [
 
 {
     id: 33,
+    clearance: true,
     ecwidId: 856805080,
     name: "BND Mask V2",
     category: "Masks",
-    price: 60,
+    price: 55,
     image: "Images/Budget/Budgeet-bnd-front.jpeg",
 
     images: [
