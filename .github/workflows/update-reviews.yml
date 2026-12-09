@@ -1,0 +1,39 @@
+
+name: Update IONOS Product Reviews
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-reviews:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch published IONOS reviews
+        run: node scripts/fetch-reviews.js
+        env:
+          ECWID_API_TOKEN: ${{ secrets.ECWID_API_TOKEN }}
+          ECWID_STORE_ID: "138801506"
+
+      - name: Save updated reviews
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reviews.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update published product reviews"
+            git push
+          fi
