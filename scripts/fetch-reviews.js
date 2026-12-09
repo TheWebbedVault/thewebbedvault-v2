@@ -33,11 +33,16 @@ async function fetchReviews() {
             }
         });
 
-        if (!response.ok) {
-            throw new Error(
-                `Ecwid API error ${response.status}: ${await response.text()}`
-            );
-        }
+       if (!response.ok) {
+    const errorBody = await response.text();
+
+    console.error("Ecwid HTTP status:", response.status);
+    console.error("Ecwid response:", errorBody);
+    console.error("Store ID:", STORE_ID);
+    console.error("Token present:", Boolean(TOKEN));
+
+    throw new Error(`Ecwid API error ${response.status}`);
+}
 
         const data = await response.json();
         const items = data.items || [];
