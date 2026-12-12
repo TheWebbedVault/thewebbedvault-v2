@@ -27,16 +27,16 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Images/Masks/Mask-pictures/tobeyred1.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
+            "Images/Masks/Mask-pictures/tobeyred1.jpeg",
             "Images/Model/Model-red-back.jpeg",
             "Images/Model/Model-red-pos.jpeg",
             "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            "Images/Masks/Mask-pictures/tobeyred2.jpeg",
+            "Images/Masks/Mask-pictures/tobeyred3.jpeg",
+            
         ],
 
          video: "Videos/tobeyvideo.mp4",
@@ -76,19 +76,19 @@ const products = [
 
         stock: 5,
 
-        image: "Images/Masks/Mask-pictures/tobey-black.front.png",
+        image: "Images/Masks/Mask-pictures/tobey1.jpeg",
 
         video: "Videos/symbiote.mp4",
 
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-black.front.png",
+            "Images/Masks/Mask-pictures/tobey1.jpeg",
             "Images/Model/Model-Symbiote-back.jpeg",
             "Images/Model/Modeel-symbiote-pose.jpeg",
             "Images/Model/Model-symbiote-comic.jpeg",
-            "Images/Masks/Mask-pictures/tobey-black.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-black.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-black.side-right.png"
+            "Images/Masks/Mask-pictures/tobey2.jpeg",
+            "Images/Masks/Mask-pictures/tobey3.jpeg",
+        
         ],
 
         description: "Black Symbiote full-head mask.",
@@ -124,18 +124,18 @@ const products = [
 
         stock: 5,
 
-        image: "Images/Masks/Mask-pictures/amazing-v1.front.png",
+        image: "Images/Masks/Mask-pictures/tasm11.jpeg",
         
         video: "Videos/tasm1.mp4",
 
         images: [
-            "Images/Masks/Mask-pictures/amazing-v1.front.png",
-            "Images/Model/Model-tasm1-look.jpeg",
-            "Images/Model/Model-tasm1-sidelook.jpeg",
-            "Images/Model/Model-tasm1-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/amazing-v1.eyes-close.png",
-            "Images/Masks/Mask-pictures/amazing-v1.side-left.png",
-            "Images/Masks/Mask-pictures/amazing-v1.close.png",
+            "Images/Masks/Mask-pictures/tasm11.jpeg",
+            "Images/Masks/Mask-pictures/tasm12.jpeg",
+            "Images/Masks/Mask-pictures/tasm13.jpeg",
+            "Images/Masks/Mask-pictures/tasm14.jpeg",
+            "Images/Masks/Mask-pictures/tasm15.jpeg"
+
+
         ],
 
         description: "The Amazing Spider- Version 1 mask.",
@@ -170,15 +170,16 @@ const products = [
 
         featured: true,
 
-        stock: 0,
+        stock: 5,
 
-        image: "Images/Masks/Mask-pictures/amazing-v2.front.png",
+        image: "Images/Masks/Mask-pictures/tasm21.jpeg",
 
         images: [
-            "Images/Masks/Mask-pictures/amazing-v2.front.png",
-            "Images/Masks/Mask-pictures/amazing-v2.eyes-close.png",
-            "Images/Masks/Mask-pictures/amazing-v2.side-left.png",
-            "Images/Masks/Mask-pictures/amazing-v2.side-right.png"
+            "Images/Masks/Mask-pictures/tasm21.jpeg",
+            "Images/Masks/Mask-pictures/tasm22.jpeg",
+            "Images/Masks/Mask-pictures/tasm23.jpeg",
+            "Images/Masks/Mask-pictures/tasm24.jpeg",
+            "Images/Masks/Mask-pictures/tasm25.jpeg"
         ],
 
         description: "The Amazing Spider- Version 2 mask.",
@@ -257,18 +258,16 @@ const products = [
 
         stock: 0,
 
-        image: "Images/Masks/Mask-pictures/brand-new-day.front.png",
+        image: "Images/Masks/Mask-pictures/bnd1.jpeg",
 
         video: "Videos/bnd.mp4",
 
 
         images: [
-            "Images/Masks/Mask-pictures/brand-new-day.front.png",
-            "Images/Model/Model-bnd-shoot.jpeg",
-            "Images/Model/BND-comic-holding.jpeg",
-            "Images/Masks/Mask-pictures/brand-new-day.eyes-close.png",
-            "Images/Masks/Mask-pictures/brand-new-day.side-left.png",
-            "Images/Masks/Mask-pictures/brand-new-day.close.png"
+            "Images/Masks/Mask-pictures/bnd1.jpeg",
+            "Images/Masks/Mask-pictures/bnd2.jpeg",
+            "Images/Masks/Mask-pictures/bnd3.jpeg",
+        
         ],
 
         description: "Inspired by:Brand New Day.",
@@ -1613,10 +1612,247 @@ const products = [
 
     returns: "30-day returns accepted."
 
-} 
+},
 
-];
 
+
+   {
+        id: 38,
+        clearance: true,
+
+        ecwidId: 882678548,
+
+        name: "Tobey Red Mask v3",
+
+        category: "Masks",
+
+        price: 73,
+
+        badge: "Collectible!",
+
+        featured: true,
+
+        stock: 3,
+
+        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+
+        images: [
+            "Images/Masks/Mask-pictures/tobey-red.front.png",
+            "Images/Model/Model-red-back.jpeg",
+            "Images/Model/Model-red-pos.jpeg",
+            "Images/Model/Model-red-handsonhead.jpeg",
+            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
+            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
+            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+        ],
+
+         video: "Videos/tobeyvideo.mp4",
+
+        description: "Premium Raimi-inspired full-head mask.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "Magnetic front and back shell",
+            "Comfortable fit"
+        ],
+
+        shipping: "Ships within 2–3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
+
+    {
+        id: 39,
+        clearance: true,
+
+        ecwidId: 882672419,
+       
+        name: "Black Symbiote Mask V3",
+
+        category: "Masks",
+
+        price: 73,
+
+        badge: "Collectible!",
+
+
+        featured: true,
+
+        stock: 5,
+
+        image: "Images/Masks/Mask-pictures/tobey-black.front.png",
+
+        video: "Videos/symbiote.mp4",
+
+
+        images: [
+            "Images/Masks/Mask-pictures/tobey-black.front.png",
+            "Images/Model/Model-Symbiote-back.jpeg",
+            "Images/Model/Modeel-symbiote-pose.jpeg",
+            "Images/Model/Model-symbiote-comic.jpeg",
+            "Images/Masks/Mask-pictures/tobey-black.eyes-close.png",
+            "Images/Masks/Mask-pictures/tobey-black.side-left.png",
+            "Images/Masks/Mask-pictures/tobey-black.side-right.png"
+        ],
+
+        description: "Black Symbiote full-head mask.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "Magnetic front and back shell",
+            "Comfortable fit"
+        ],
+
+        shipping: "Ships within 2–3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
+
+    {
+        id: 40,
+        clearance: true,
+        ecwidId: 8882679039,
+       
+        name: "Amazing Spider 1 V3",
+
+        category: "Masks",
+
+        price: 73,
+
+        badge: "Desirable!",
+
+        featured: true,
+
+        stock: 5,
+
+        image: "Images/Masks/Mask-pictures/amazing-v1.front.png",
+        
+        video: "Videos/tasm1.mp4",
+
+        images: [
+            "Images/Masks/Mask-pictures/amazing-v1.front.png",
+            "Images/Model/Model-tasm1-look.jpeg",
+            "Images/Model/Model-tasm1-sidelook.jpeg",
+            "Images/Model/Model-tasm1-handsonhead.jpeg",
+            "Images/Masks/Mask-pictures/amazing-v1.eyes-close.png",
+            "Images/Masks/Mask-pictures/amazing-v1.side-left.png",
+            "Images/Masks/Mask-pictures/amazing-v1.close.png",
+        ],
+
+        description: "The Amazing Spider- Version 1 mask.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "Magnetic front and back shell",
+            "Detachable fabric"
+        ],
+
+        shipping: "Ships within 2–3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
+
+    {
+        id: 41,
+        clearance: true,
+
+        ecwidId: 882678537,
+        
+        name: "Amazing Spider 2 V3",
+
+        category: "Masks",
+
+        price: 73,
+
+        badge: "Best Seller!",
+
+        featured: true,
+
+        stock: 0,
+
+        image: "Images/Masks/Mask-pictures/amazing-v2.front.png",
+
+        images: [
+            "Images/Masks/Mask-pictures/amazing-v2.front.png",
+            "Images/Masks/Mask-pictures/amazing-v2.eyes-close.png",
+            "Images/Masks/Mask-pictures/amazing-v2.side-left.png",
+            "Images/Masks/Mask-pictures/amazing-v2.side-right.png"
+        ],
+
+        description: "The Amazing Spider- Version 2 mask.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "Magnetic front and back shell",
+            "Detachable fabric"
+        ],
+
+        shipping: "Ships within 2–3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
+
+     {
+        id: 6,
+        clearance: false,
+
+        ecwidId: 846610122,
+
+        name: "Brand New Day Mask",
+
+        category: "Masks",
+
+        price: 75,
+
+        badge: "Trending!",
+
+        featured: true,
+
+        stock: 0,
+
+        image: "Images/Masks/Mask-pictures/brand-new-day-front.png",
+
+        video: "Videos/bnd.mp4",
+
+
+        images: [
+            "Images/Masks/Mask-pictures/brand-new-day-front.png",
+            "Images/Masks/Model/Model-bnd-shoot.jpeg",
+            "Images/Masks/Model/BND-comic-holding.jpeg",
+            "Images/Masks/Mask-pictures/brand-new-day-eyes-close.png",
+            "Images/Masks/Mask-pictures/brand-new-day-side-left.png",
+            "Images/Masks/Mask-pictures/brand-new-day-side-right.png"
+        ],
+
+        description: "Inspired by:Brand New Day.",
+
+        features: [
+            "Raised 3D webbing",
+            "Magnetic lenses",
+            "Premium lycra fabric",
+            "Magnetic front and back shell",
+            "Detachable fabric"
+        ],
+
+        shipping: "Ships within 2–3 business days.",
+
+        returns: "30-day returns accepted."
+
+    },
+
+    ];
 
 /* ==========================================================
    PROTECT PRODUCT DATABASE
