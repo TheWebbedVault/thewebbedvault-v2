@@ -1828,7 +1828,7 @@ const products = [
 
 
         images: [
-            "Images/Masks/Mask-pictures/brand-new-day-front.png",
+            "Images/Masks/Mask-pictures/brand-new-day.front.png",
             "Images/Masks/Model/Model-bnd-shoot.jpeg",
             "Images/Masks/Model/BND-comic-holding.jpeg",
             "Images/Masks/Mask-pictures/brand-new-day-eyes-close.png",
