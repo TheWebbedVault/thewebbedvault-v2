@@ -126,7 +126,7 @@ const products = [
 
         image: "Images/Masks/Mask-pictures/tasm13.jpeg",
         
-        video: "Videos/tasm1.mp4",
+        video: "Videos",
 
         images: [
             "Images/Masks/Mask-pictures/tasm13.jpeg",
