@@ -124,14 +124,14 @@ const products = [
 
         stock: 5,
 
-        image: "Images/Masks/Mask-pictures/tasm11.jpeg",
+        image: "Images/Masks/Mask-pictures/tasm13.jpeg",
         
         video: "Videos/tasm1.mp4",
 
         images: [
-            "Images/Masks/Mask-pictures/tasm11.jpeg",
-            "Images/Masks/Mask-pictures/tasm12.jpeg",
             "Images/Masks/Mask-pictures/tasm13.jpeg",
+            "Images/Masks/Mask-pictures/tasm12.jpeg",
+            "Images/Masks/Mask-pictures/tasm11.jpeg",
             "Images/Masks/Mask-pictures/tasm14.jpeg",
             "Images/Masks/Mask-pictures/tasm15.jpeg"
 
@@ -1626,7 +1626,7 @@ const products = [
 
         category: "Masks",
 
-        price: 73,
+        price: 72,
 
         badge: "Collectible!",
 
@@ -1674,7 +1674,7 @@ const products = [
 
         category: "Masks",
 
-        price: 73,
+        price: 72,
 
         badge: "Collectible!",
 
@@ -1723,7 +1723,7 @@ const products = [
 
         category: "Masks",
 
-        price: 73,
+        price: 72,
 
         badge: "Desirable!",
 
@@ -1771,7 +1771,7 @@ const products = [
 
         category: "Masks",
 
-        price: 73,
+        price: 72,
 
         badge: "Best Seller!",
 
@@ -1805,8 +1805,8 @@ const products = [
     },
 
      {
-        id: 6,
-        clearance: false,
+        id: 42,
+        clearance: true,
 
         ecwidId: 846610122,
 
@@ -1814,7 +1814,7 @@ const products = [
 
         category: "Masks",
 
-        price: 75,
+        price: 72,
 
         badge: "Trending!",
 
