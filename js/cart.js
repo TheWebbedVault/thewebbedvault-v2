@@ -55,7 +55,13 @@ const ECWID_PRODUCT_IDS = {
     "Game5 Symbiote": 880661102,
     "Game5 Venom mask": 880661104,
     "Gwen mask": 880685342,
-    "Amazing 1 Webshooters": 880661105
+    "Amazing 1 Webshooters": 880661105,
+
+    "Tobey Red Mask V3": 882678548,
+    "Black Symbiote Mask V3": 882672419,
+    "Amazing Spider 1 V3": 8882679039,
+    "Amazing Spider 2 V3": 882678537
+   
 
 };
 
