@@ -6132,3 +6132,49 @@ p{
         font-size: 12px;
     }
 }
+
+/* CLEARANCE SALE BANNER */
+.clearance-banner {
+    display: block;
+    width: 100%;
+    background: linear-gradient(90deg, #b00020, #ed1c24, #b00020);
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 10px 0;
+    transition: 0.2s ease;
+}
+
+.clearance-banner:hover {
+    background: linear-gradient(90deg, #ed1c24, #ff3030, #ed1c24);
+    transform: scale(1.01);
+}
+
+.clearance-banner-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 18px;
+}
+
+.clearance-banner-text span {
+    font-size: 13px;
+    font-weight: normal;
+}
+
+@media (max-width: 600px) {
+    .clearance-banner {
+        padding: 12px 6px;
+    }
+
+    .clearance-banner-text {
+        font-size: 15px;
+    }
+
+    .clearance-banner-text span {
+        font-size: 12px;
+    }
+}
