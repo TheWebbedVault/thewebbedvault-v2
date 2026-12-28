@@ -21,9 +21,9 @@ const products = [
 
         price: 75,
 
-        badge: "Collectible!",
+        badge: "SOLD OUT!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
@@ -69,10 +69,10 @@ const products = [
 
         price: 75,
 
-        badge: "Collectible!",
+        badge: "SOLD OUT!",
 
 
-        featured: true,
+        featured: false,
 
         stock: 5,
 
@@ -1429,7 +1429,7 @@ const products = [
     ],
 
     badge: "Budget",
-    featured: false,
+    featured: true,
     description: "Budget-friendly BND Spider-Man mask with premium styling and everyday comfort.",
     shipping: "Free UK shipping over £150",
     returns: "30-day returns",
@@ -1581,7 +1581,7 @@ const products = [
 
     price: 20,
 
-    badge: "Perfect",
+    badge: "SOLD OUT!",
 
     featured: true,
 
@@ -1628,9 +1628,9 @@ const products = [
 
         price: 72,
 
-        badge: "Collectible!",
+        badge: "SOLD OUT!",
 
-        featured: true,
+        featured: false,
 
         stock: 3,
 
@@ -1727,7 +1727,7 @@ const products = [
 
         badge: "Desirable!",
 
-        featured: true,
+        featured: false,
 
         stock: 5,
 
@@ -1775,7 +1775,7 @@ const products = [
 
         badge: "Best Seller!",
 
-        featured: true,
+        featured: false,
 
         stock: 0,
 
@@ -1818,7 +1818,7 @@ const products = [
 
         badge: "Trending!",
 
-        featured: true,
+        featured: false,
 
         stock: 0,
 
