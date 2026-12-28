@@ -6057,19 +6057,19 @@ p{
 
 /* CHRISTMAS SALE BANNER */
 .christmas-sale-banner {
-    width: 100%;
+    width: 80%;
     background: linear-gradient(110deg, #071d18, #123e2c, #071d18);
     color: #fff;
     text-align: center;
-    padding: 25px 15px;
+    padding: 20px 10px;
     box-sizing: border-box;
-    border-bottom: 2px solid #c9a45c;
+    border-bottom: 1px solid #c9a45c;
     position: relative;
     overflow: hidden;
 }
 
 .christmas-sale-content {
-    max-width: 1200px;
+    max-width: 1000px;
     margin: auto;
 }
 
@@ -6091,7 +6091,7 @@ p{
 }
 
 .christmas-sale-banner p {
-    font-size: 15px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.5px;
     margin: 10px 0 5px;
@@ -6133,48 +6133,54 @@ p{
     }
 }
 
-/* CLEARANCE SALE BANNER */
 .clearance-banner {
     display: block;
+    position: relative;
+    z-index: 10;
     width: 100%;
-    background: linear-gradient(90deg, #b00020, #ed1c24, #b00020);
-    color: white;
+    box-sizing: border-box;
+    padding: 20px 15px;
+    margin: 0 auto 15px;
+    background: linear-gradient(90deg, #111827, #8b0000, #111827);
+    color: white !important;
+    text-decoration: none !important;
     text-align: center;
-    padding: 15px 10px;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 8px;
-    margin: 10px 0;
-    transition: 0.2s ease;
+    border-bottom: 3px solid #ed1c24;
+    cursor: pointer;
+    transition: 0.25s ease;
 }
 
 .clearance-banner:hover {
-    background: linear-gradient(90deg, #ed1c24, #ff3030, #ed1c24);
+    background: linear-gradient(90deg, #8b0000, #ed1c24, #8b0000);
     transform: scale(1.01);
 }
 
-.clearance-banner-text {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    font-size: 18px;
+.clearance-banner-content {
+    pointer-events: none;
 }
 
-.clearance-banner-text span {
-    font-size: 13px;
-    font-weight: normal;
+.clearance-banner-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.clearance-banner-heading {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.clearance-banner-subtitle {
+    font-size: 14px;
 }
 
 @media (max-width: 600px) {
     .clearance-banner {
-        padding: 12px 6px;
+        padding: 16px 8px;
     }
 
-    .clearance-banner-text {
+    .clearance-banner-heading {
         font-size: 15px;
-    }
-
-    .clearance-banner-text span {
-        font-size: 12px;
     }
 }
