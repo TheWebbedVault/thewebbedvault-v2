@@ -1063,16 +1063,16 @@ const products = [
 
         stock: 3,
 
-        image: "Images/Masks/Mask-pictures/tobey-red.front.png",
+        image: "Image",
 
         images: [
-            "Images/Masks/Mask-pictures/tobey-red.front.png",
-            "Images/Model/Model-red-back.jpeg",
-            "Images/Model/Model-red-pos.jpeg",
-            "Images/Model/Model-red-handsonhead.jpeg",
-            "Images/Masks/Mask-pictures/tobey-red.eyes-close.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-left.png",
-            "Images/Masks/Mask-pictures/tobey-red.side-right.png"
+            "Images",
+            "Images",
+            "Images",
+            "Images",
+            "Images",
+            "Images",
+            "Images"
         ],
 
          video: "Videos/tobeyvideo.mp4",
