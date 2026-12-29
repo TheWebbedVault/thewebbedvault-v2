@@ -286,48 +286,90 @@
 
 </section>
 
-    <!-- ==========================================================
-         SHOP TOOLBAR
-    =========================================================== -->
+  
+<main>
 
+    <!-- SHOP TOOLBAR -->
     <section class="shop-toolbar">
 
         <div class="shop-search">
-
             <i class="fa-solid fa-magnifying-glass"></i>
-
             <input
                 type="search"
                 id="shopSearch"
                 placeholder="Search products...">
-
         </div>
 
         <div class="shop-sort">
-
-            <label for="sortProducts">
-
-                Sort By
-
-            </label>
+            <label for="sortProducts">Sort By</label>
 
             <select id="sortProducts">
-
                 <option value="featured">Featured</option>
-
                 <option value="newest">Newest</option>
-
                 <option value="low-high">Price: Low to High</option>
-
                 <option value="high-low">Price: High to Low</option>
-
                 <option value="name">Alphabetical</option>
-
             </select>
-
         </div>
 
     </section>
+
+    <!-- RESULTS BAR -->
+    <section class="results-bar">
+        <p>
+            Showing
+            <strong id="productCount">0</strong>
+            Products
+        </p>
+    </section>
+
+    <!-- NORMAL SHOP PRODUCTS -->
+    <section class="shop-products">
+
+        <div
+            id="productsContainer"
+            class="products-grid">
+        </div>
+
+    </section>
+
+    <!-- LOAD MORE -->
+    <section class="load-more-section">
+        <button
+            class="load-more-btn"
+            id="loadMoreBtn">
+            Load More Products
+        </button>
+    </section>
+
+    <!-- CLEARANCE SECTION -->
+    <section
+        class="clearance-section"
+        id="clearanceSection">
+
+        <div class="clearance-heading">
+
+            <span class="clearance-kicker">
+                LIMITED-TIME OFFERS
+            </span>
+
+            <h1>Clearance</h1>
+
+            <p>
+                Selected items at reduced prices.
+                Once they're gone, they're gone.
+            </p>
+
+        </div>
+
+        <div
+            id="clearanceProducts"
+            class="products-grid">
+        </div>
+
+    </section>
+
+</main>
 
    
 
